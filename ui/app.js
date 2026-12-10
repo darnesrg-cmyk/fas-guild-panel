@@ -1,4 +1,4 @@
-import {apiOrigin, editor} from './panel-config.js';
+import {apiOrigin, editor, editorEnabled} from './panel-config.js';
 import {createCompareView} from './compare-view.js?v=compare';
 import {createTroopsLevelView} from './troops-level.js';
 import {createRankingsView, rankingPages} from './rankings-view.js?v=ranking-coverage';
@@ -14,7 +14,7 @@ import {openGuildSnapshotImport} from './guild-snapshot-view.js?v=roster-endpoin
 const $ = (s, root=document) => root.querySelector(s);
 const screen = $('#screen'), dialog = $('#dialog');
 const stateUrl = editor ? '/api/admin/state' : apiOrigin+'/api/state';
-if (!editor && apiOrigin) {
+if (!editor && editorEnabled && apiOrigin) {
   const link=$('#editor-link');
   link.href=apiOrigin+'/editor/';
   link.hidden=false;

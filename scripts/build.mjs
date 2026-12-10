@@ -89,4 +89,4 @@ for (const [url, [path]] of Object.entries(files)) {
   await mkdir(dirname(dest),{recursive:true});
   await copyFile(path,dest);
 }
-await writeFile(resolve(out,'panel-config.js'),'export const apiOrigin = '+JSON.stringify(api.origin)+';\nexport const editor = false;\n');
+await writeFile(resolve(out,'panel-config.js'),'export const apiOrigin = '+JSON.stringify(api.origin)+';\nexport const editor = false;\nexport const editorEnabled = '+(process.env.FAS_EDITOR_ENABLED==='true')+';\n');
