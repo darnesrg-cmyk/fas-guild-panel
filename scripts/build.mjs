@@ -79,6 +79,10 @@ const local = api.protocol === 'http:' && ['localhost','127.0.0.1'].includes(api
 if ((!local && api.protocol !== 'https:') || api.href !== api.origin+'/') {
   throw new Error('FAS_API_ORIGIN must be an HTTPS origin without a path.');
 }
+const editorOrigin = process.env.FAS_EDITOR_ORIGIN ? new URL(process.env.FAS_EDITOR_ORIGIN) : null;
+if (editorOrigin && (editorOrigin.protocol !== 'https:' || editorOrigin.href !== editorOrigin.origin+'/')) {
+  throw new Error('FAS_EDITOR_ORIGIN must be an HTTPS origin without a path.');
+}
 const out = resolve('dist/pages');
 if (!out.endsWith(sep+'dist'+sep+'pages')) throw new Error('Unexpected artifact path');
 await rm(out,{recursive:true,force:true});
@@ -89,4 +93,4 @@ for (const [url, [path]] of Object.entries(files)) {
   await mkdir(dirname(dest),{recursive:true});
   await copyFile(path,dest);
 }
-await writeFile(resolve(out,'panel-config.js'),'export const apiOrigin = '+JSON.stringify(api.origin)+';\nexport const editor = false;\nexport const editorEnabled = '+(process.env.FAS_EDITOR_ENABLED==='true')+';\n');
+await writeFile(resolve(out,'panel-config.js'),'export const apiOrigin = '+JSON.stringify(api.origin)+';\nexport const editor = false;\nexport const editorOrigin = '+JSON.stringify(editorOrigin?.origin??'')+';\n');
