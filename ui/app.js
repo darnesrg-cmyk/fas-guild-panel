@@ -1,4 +1,4 @@
-import {apiOrigin, editor, editorOrigin} from './panel-config.js';
+import {apiOrigin, editor} from './panel-config.js';
 import {createCompareView} from './compare-view.js?v=compare';
 import {createTroopsLevelView} from './troops-level.js';
 import {createRankingsView, rankingPages} from './rankings-view.js?v=ranking-coverage';
@@ -14,11 +14,6 @@ import {openGuildSnapshotImport} from './guild-snapshot-view.js?v=roster-endpoin
 const $ = (s, root=document) => root.querySelector(s);
 const screen = $('#screen'), dialog = $('#dialog');
 const stateUrl = editor ? '/api/admin/state' : apiOrigin+'/api/state';
-if (!editor && editorOrigin) {
-  const link=$('#editor-link');
-  link.href=editorOrigin+'/editor/';
-  link.hidden=false;
-}
 
 const icons = {
   home:'M3 10 12 3l9 7v10h-6v-6H9v6H3z', people:'M16 21v-2c0-3-3-4-6-4s-6 1-6 4v2m16 0v-2c0-2-1-3-3-4M14 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0zm3-4a4 4 0 0 1 0 8',

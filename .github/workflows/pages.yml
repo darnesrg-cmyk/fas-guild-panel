@@ -24,7 +24,6 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Build and verify public files
         env:
-          FAS_EDITOR_ORIGIN: https://fas-guild-editor.darnes-rg.workers.dev
           FAS_API_ORIGIN: ${{ vars.FAS_API_ORIGIN }}
         run: |
           test -n "$FAS_API_ORIGIN"
