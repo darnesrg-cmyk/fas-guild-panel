@@ -1,6 +1,13 @@
 name: Deploy FAS dashboard to GitHub Pages
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/pages.yml
+      - scripts/build.mjs
+      - ui/**
+      - vendor/**
 permissions:
   contents: read
 concurrency:
