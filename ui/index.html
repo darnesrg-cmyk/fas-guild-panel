@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#131416">
+<link rel="icon" href="./fas-crest.webp?v=20">
+<title>Lands of Jail · Guild Dashboard</title>
+<link rel="stylesheet" href="./style-rankings.css?v=compare">
+<script type="module" src="./app-rankings.js?v=compare"></script>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+  <div class="brand"><img class="brand-crest" src="./fas-crest.webp?v=20" alt=""><div><strong>FAS</strong><small>Lands of Jail · 312</small></div></div>
+  <nav aria-label="Dashboard navigation" id="nav">
+    <button data-tab="home" aria-current="page"><span data-icon="home"></span>Overview</button>
+    <button data-tab="members"><span data-icon="people"></span>Members</button>
+    <button data-tab="power"><span data-icon="bolt"></span>Power</button>
+    <button data-tab="troops-level"><span data-icon="troops"></span>Troops Level</button>
+    <button data-tab="cage"><span data-icon="events"></span>Cage</button>
+    <button data-tab="compare"><span data-icon="compare"></span>Compare</button>
+    <button data-tab="rankings"><span data-icon="rankings"></span>Rankings</button>
+    <button data-tab="updates"><span data-icon="history"></span>Update Log</button>
+  </nav>
+  <div class="side-foot"><span class="live-dot"></span> <span id="connection">Connecting…</span></div>
+</aside>
+<main>
+  <header class="top"><div class="breadcrumb">Guild Dashboard <span>/</span> <strong id="crumb">Overview</strong></div><a id="editor-link" class="button light" hidden>Open editor</a></header>
+  <div class="main-body" id="screen" aria-live="off"><section class="panel"><p>Loading dashboard…</p></section></div>
+</main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+</body>
+</html>

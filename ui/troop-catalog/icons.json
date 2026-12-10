@@ -1,0 +1,2172 @@
+{
+  "placeholder": {
+    "key": "placeholder",
+    "path": "icons/placeholder.svg",
+    "width": 64,
+    "height": 64,
+    "transparency": true,
+    "source": "Original neutral artwork"
+  },
+  "icons": {
+    "ChiefTreasure:Book01": {
+      "path": "icons/ChiefTreasure-Book01.png",
+      "width": 116,
+      "height": 115,
+      "transparency": true,
+      "nominalSize": [
+        140,
+        140
+      ],
+      "sha256": "065d205dd6100f0ff58c3a54a0e139efe1c0c2421d954bf652d1f85011179d96",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/Book/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:Book02": {
+      "path": "icons/ChiefTreasure-Book02.png",
+      "width": 115,
+      "height": 114,
+      "transparency": true,
+      "nominalSize": [
+        140,
+        140
+      ],
+      "sha256": "5fefd415d9a4d19900f5910cbe31f874916bf765ec3e59aee2c9d969b084a0f7",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/Book/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:Book03": {
+      "path": "icons/ChiefTreasure-Book03.png",
+      "width": 114,
+      "height": 121,
+      "transparency": true,
+      "nominalSize": [
+        140,
+        140
+      ],
+      "sha256": "36df922bd415b5b4883ed1f3aeebbe1bba366170bbc9a41c6fa9121712500d28",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/Book/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:Book04": {
+      "path": "icons/ChiefTreasure-Book04.png",
+      "width": 115,
+      "height": 118,
+      "transparency": true,
+      "nominalSize": [
+        140,
+        140
+      ],
+      "sha256": "ff65f0b1028ed81df6706b346f3f2039a1e18e39f6c807e6000fc73560d220e0",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/Book/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:Book05": {
+      "path": "icons/ChiefTreasure-Book05.png",
+      "width": 115,
+      "height": 116,
+      "transparency": true,
+      "nominalSize": [
+        140,
+        140
+      ],
+      "sha256": "90670b1fcf6b0cf8b2095d2f7dc53ac3015967bb5a660b57bca9a763aaa15f64",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/Book/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:Book06": {
+      "path": "icons/ChiefTreasure-Book06.png",
+      "width": 117,
+      "height": 113,
+      "transparency": true,
+      "nominalSize": [
+        140,
+        140
+      ],
+      "sha256": "0b7359bc1692e3bf2c7e22b3bc903a15171cde8e0d3306d887ad3cea07155486",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/Book/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefA1": {
+      "path": "icons/ChiefTreasure-IconChiefA1.png",
+      "width": 151,
+      "height": 122,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "ed6e02f7086ea69df21bab07a441d044c9febf8f1d005bb0a5004b712997c6cf",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefA2": {
+      "path": "icons/ChiefTreasure-IconChiefA2.png",
+      "width": 150,
+      "height": 166,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "1c7beebb6404691e693a274441c05272f30a495dc486a7122fee429b1dddb809",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefA3": {
+      "path": "icons/ChiefTreasure-IconChiefA3.png",
+      "width": 149,
+      "height": 150,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "91713ffaee2e0c86c24e81496334d3ace7b4ce2a053680818fd5fe6f7425468b",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefA4": {
+      "path": "icons/ChiefTreasure-IconChiefA4.png",
+      "width": 164,
+      "height": 148,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "4e07c15c6ac3258d42bfe61ac08ec84860178b6950ba6866cd67891ba01ee488",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefA5": {
+      "path": "icons/ChiefTreasure-IconChiefA5.png",
+      "width": 176,
+      "height": 163,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "8e72e585ef46fb7586cfb819631b4e388c64910533a4f67f39599231f0899132",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefB1": {
+      "path": "icons/ChiefTreasure-IconChiefB1.png",
+      "width": 125,
+      "height": 141,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "f72d0ddd3517e689471486557a69ffc820d1220ef69bfd3bc705f08f62ed2450",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefB2": {
+      "path": "icons/ChiefTreasure-IconChiefB2.png",
+      "width": 129,
+      "height": 152,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "4e14d102d334f9b7f5214d282bf63fdfb377c621cd3feecbd22cb24e41cdc47f",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefB3": {
+      "path": "icons/ChiefTreasure-IconChiefB3.png",
+      "width": 165,
+      "height": 154,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "db71c03e9589a881aaf9c0f128a027cb5d5a52a6f125ed9fb90eb18d9a0b66d1",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefB4": {
+      "path": "icons/ChiefTreasure-IconChiefB4.png",
+      "width": 223,
+      "height": 141,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "3a84a7063994cf422f388151ccd80d1e118d383e9a929431f908c2f9fd844949",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefB5": {
+      "path": "icons/ChiefTreasure-IconChiefB5.png",
+      "width": 186,
+      "height": 181,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "06e6b43e5b8c4fc6291ecc48f14480f8647ef92557d21d2c659aed5dc0b96ff4",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefC1": {
+      "path": "icons/ChiefTreasure-IconChiefC1.png",
+      "width": 105,
+      "height": 127,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "5a298f1d3ab47d2a8c69ab5835c5710e1f8fe429cd16a202d48d773e05c19fd3",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefC2": {
+      "path": "icons/ChiefTreasure-IconChiefC2.png",
+      "width": 111,
+      "height": 130,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "588431c09e0a69557a387e3c99aeb862914e3cd465a8b0bb79bea8700cc155c8",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefC3": {
+      "path": "icons/ChiefTreasure-IconChiefC3.png",
+      "width": 110,
+      "height": 135,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "8dfacb1fe8e40c44f7564e2b04075689c8c3f68362795364b008b6167aea457c",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefC4": {
+      "path": "icons/ChiefTreasure-IconChiefC4.png",
+      "width": 126,
+      "height": 151,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "1ca268d9c8777ecb831677ff286f76597d6b95ce2aeebd63593b2b6e67a62c6e",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefC5": {
+      "path": "icons/ChiefTreasure-IconChiefC5.png",
+      "width": 136,
+      "height": 173,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "71d88915d11fad53c11f4e0a68b81f99c1b0d84efecc6f2d7fb07f3de5007736",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefD1": {
+      "path": "icons/ChiefTreasure-IconChiefD1.png",
+      "width": 122,
+      "height": 145,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "717d7c8926d9a3ba634eb3add6dffb7a68dcf23b90a4a8ab574acb904e49daf5",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefD2": {
+      "path": "icons/ChiefTreasure-IconChiefD2.png",
+      "width": 129,
+      "height": 154,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "f20b32cbc958f6de1cc4b2ae777ae50ef953122c9c5cbb8b7b3c809a0840e256",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefD3": {
+      "path": "icons/ChiefTreasure-IconChiefD3.png",
+      "width": 141,
+      "height": 171,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "9968563125f81a79e787b8b9f5509ff92e3de574d02829f2e75d57e21b960113",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefD4": {
+      "path": "icons/ChiefTreasure-IconChiefD4.png",
+      "width": 141,
+      "height": 178,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "061ea41e183db182297bd9e3b3ca513921ba7d5b6462bafec2ba5be3bad84e38",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefD5": {
+      "path": "icons/ChiefTreasure-IconChiefD5.png",
+      "width": 152,
+      "height": 175,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "a108fdcceec82595670a440a1c907c63b0beaf5683a714a20baaa28ec7bc59fe",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefE1": {
+      "path": "icons/ChiefTreasure-IconChiefE1.png",
+      "width": 152,
+      "height": 141,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "73751f7fedf0aefd399eaadddd32cdd35feac995b50dad085622a433e8a513e1",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefE2": {
+      "path": "icons/ChiefTreasure-IconChiefE2.png",
+      "width": 166,
+      "height": 143,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "d14d365dd896d75ea5eca2f06b8f33d7c3bf4003c28cde218e1ca3ebd8aefef1",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefE3": {
+      "path": "icons/ChiefTreasure-IconChiefE3.png",
+      "width": 164,
+      "height": 151,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "371a89fd6da74a4e2383fde7ed5b50cda80aa61735cde2ceec32ae45c117f6a7",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefE4": {
+      "path": "icons/ChiefTreasure-IconChiefE4.png",
+      "width": 210,
+      "height": 149,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "59962fb0048c0866b7a68f68684c8c6b0bb5e8d6a3686c2d3876c9e63822bf02",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefE5": {
+      "path": "icons/ChiefTreasure-IconChiefE5.png",
+      "width": 202,
+      "height": 161,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "7df9f13dbd8b4442c1417bc2044afd0dc6976996d886d879cba1d629b878fa75",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefF1": {
+      "path": "icons/ChiefTreasure-IconChiefF1.png",
+      "width": 205,
+      "height": 123,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "e816cc1cc78f23a47deaf278601ac4b70be9b04039b63a755a0ad5a1f1b7ad24",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefF2": {
+      "path": "icons/ChiefTreasure-IconChiefF2.png",
+      "width": 212,
+      "height": 156,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "19c372f11c7bf8c412cbc31f49d74ed1485ef85cec728f2739e7ec1f230b5d28",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefF3": {
+      "path": "icons/ChiefTreasure-IconChiefF3.png",
+      "width": 221,
+      "height": 127,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "278acc005519767118542efd10cc76f6c755d140d3bd99543b9b82a51bfe6055",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefF4": {
+      "path": "icons/ChiefTreasure-IconChiefF4.png",
+      "width": 228,
+      "height": 112,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "45de5f2ab59ea00ef0f1dec75bb4a5b13877e32a0911329e788a84312a42e236",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "ChiefTreasure:IconChiefF5": {
+      "path": "icons/ChiefTreasure-IconChiefF5.png",
+      "width": 227,
+      "height": 134,
+      "transparency": true,
+      "nominalSize": [
+        234,
+        192
+      ],
+      "sha256": "5ffcbf6e3b5ec52ba41d89b6b253a863ac702881faf900b2c3e7feacb0792db1",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "ChiefTreasure_fui",
+        "spritePath": "/images/IconChief/",
+        "atlas": "ChiefTreasure_atlas0.png",
+        "bundle": "assets_assetspackage_fairygui_chieftreasure_atlas0.bundle",
+        "bundleHash": "562cb1059a725bd269bb8f38bb697315"
+      }
+    },
+    "Hero:71001": {
+      "path": "icons/Hero-71001.png",
+      "width": 170,
+      "height": 155,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "2995b99a16dfdee87b7d2525874cda26d55715395f41522cf5179ace2e2b8be5",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71002": {
+      "path": "icons/Hero-71002.png",
+      "width": 170,
+      "height": 185,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "cedf4caeb23032ff95ce6626cc7e7be09e96c1467f40d25b17e19501a95d07de",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71003": {
+      "path": "icons/Hero-71003.png",
+      "width": 171,
+      "height": 185,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "3b3043ec40e553e573693aa668881eb83d47dedf1367d0e6b382fc9be541a62a",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71004": {
+      "path": "icons/Hero-71004.png",
+      "width": 172,
+      "height": 210,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "113aace62f21a9428509224e4d08aabdf8ef5b3f444f1fb39177cdb952ed513a",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71005": {
+      "path": "icons/Hero-71005.png",
+      "width": 185,
+      "height": 228,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "413e4e3c01039dfca739a74519312c2a11b1ecfb468a811941b13cf932170c3a",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71006": {
+      "path": "icons/Hero-71006.png",
+      "width": 205,
+      "height": 250,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "e7af46f3078a45d463441cc9758f48638179326f381aa19e581e05667434bf1a",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71011": {
+      "path": "icons/Hero-71011.png",
+      "width": 154,
+      "height": 191,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "821a84b2bfff868c96e65ab840ea8d4f0d98d3caea717df7a97fb6464bf058ae",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71012": {
+      "path": "icons/Hero-71012.png",
+      "width": 158,
+      "height": 199,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "f18c73ed2d272e633e47478790b53238b267c9084d2962a533c842cf32089ab7",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71013": {
+      "path": "icons/Hero-71013.png",
+      "width": 166,
+      "height": 205,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "54deb36fc47816e4b3e854a7d10c030185b7a24d838d8f9fa9a34ee6455bccd3",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71014": {
+      "path": "icons/Hero-71014.png",
+      "width": 172,
+      "height": 213,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "aca508b05126cd2766d9b6cd742f2497cd4e1e002c7e07937277e54693a341f5",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71015": {
+      "path": "icons/Hero-71015.png",
+      "width": 182,
+      "height": 213,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "4642e81cd5b85d2b09012ed93d9ddb52aa608357fc3ee37f4fa93ba71d996f5d",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71016": {
+      "path": "icons/Hero-71016.png",
+      "width": 205,
+      "height": 219,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "6224a24032b9ee9390de994f403e7da86c791456ae9892992482b61f3231b32a",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71021": {
+      "path": "icons/Hero-71021.png",
+      "width": 177,
+      "height": 192,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "b66f89fc51578e22b9e4ff802b5d8da0e63f520bef434abd697918306f138992",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71022": {
+      "path": "icons/Hero-71022.png",
+      "width": 205,
+      "height": 202,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "b22eeab8fc3ec7b49f5001fa3490b2f11d30bef1d405f409878550bdccd6256b",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71023": {
+      "path": "icons/Hero-71023.png",
+      "width": 210,
+      "height": 220,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "e7c52badc02c7f46eb5092259b44d96d0153613483042a378cb65784f5c878d0",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71024": {
+      "path": "icons/Hero-71024.png",
+      "width": 210,
+      "height": 221,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "b44c27a452a3214fec7d0402e36b2e20d63eb1b9b97d903333d42f7aca7abe3b",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71025": {
+      "path": "icons/Hero-71025.png",
+      "width": 242,
+      "height": 233,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "8f7a1d9af3c2fe47d0099d7518c6506cc856291dc6c94a062d93b166e53a5e32",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71026": {
+      "path": "icons/Hero-71026.png",
+      "width": 276,
+      "height": 245,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "227326df295be07e34138b81a4f9ac63766935558dd126bf74b44823b230f591",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71031": {
+      "path": "icons/Hero-71031.png",
+      "width": 150,
+      "height": 176,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "1deb867900c91a9dd02b3cd6367b0863fd483af922f6b237a52a7712917d07a3",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71032": {
+      "path": "icons/Hero-71032.png",
+      "width": 150,
+      "height": 176,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "9d7d459feb502b5c578b3667ba872bdd293889221914120b3b6a50668b4d1b90",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71033": {
+      "path": "icons/Hero-71033.png",
+      "width": 163,
+      "height": 189,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "b5b5a7c948adc8e3623b907918cf102bbede71dda996a4fc7aceb72e883ea675",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71034": {
+      "path": "icons/Hero-71034.png",
+      "width": 163,
+      "height": 199,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "06df94fca6a19edc674be90088e737b27f4694287e4b51886c4da2c08bccf321",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71035": {
+      "path": "icons/Hero-71035.png",
+      "width": 186,
+      "height": 211,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "a66af3a27661145d155f097c92975fa49f467740f8c2168ee5670530bb72ae4b",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:71036": {
+      "path": "icons/Hero-71036.png",
+      "width": 186,
+      "height": 224,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "5ceb330e17944daf7a01b236bd63bb67755c2fe7970701079b3f23ead20ad0b8",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72001": {
+      "path": "icons/Hero-72001.png",
+      "width": 147,
+      "height": 181,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "908626fd210ea25a6524cfa6ca79bb9578748518b1372bc502544d0b12a41e5a",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72002": {
+      "path": "icons/Hero-72002.png",
+      "width": 146,
+      "height": 190,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "b10089eae3947ad834037076d66521a290884366d2d59e62080616b1a99d813c",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72003": {
+      "path": "icons/Hero-72003.png",
+      "width": 161,
+      "height": 201,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "56b07090c2d5865157dbf83b7d4495ed0f10e8759bee0313cc45786dbfb62094",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72004": {
+      "path": "icons/Hero-72004.png",
+      "width": 169,
+      "height": 201,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "e0792aba8c78ee8f59ab2bef3b73f23453d9fb319e5f7baf4c375f9be8fe306c",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72005": {
+      "path": "icons/Hero-72005.png",
+      "width": 211,
+      "height": 209,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "559ec8ab16edb2c53c6ccfa7ae96d0d12ac9d990b68f138489230f9fdb4d7a01",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72006": {
+      "path": "icons/Hero-72006.png",
+      "width": 221,
+      "height": 213,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "1eca7999abc745533056d7f0a4657cc7b2239554924f2fc89f97ea5a56c5758a",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72011": {
+      "path": "icons/Hero-72011.png",
+      "width": 164,
+      "height": 194,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "86c30cdb84a9f15f5e4e48f39d43d673b8a18f13b79c31e2d75da544810167cf",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72012": {
+      "path": "icons/Hero-72012.png",
+      "width": 171,
+      "height": 207,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "a150b990131c041339c966003256c0d86b88a788e102e557329e7f1721219174",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72013": {
+      "path": "icons/Hero-72013.png",
+      "width": 183,
+      "height": 224,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "bb0b3899ac7b931344c88e9bbd3b117261c148f2b87c8f27a34073bfad96889a",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72014": {
+      "path": "icons/Hero-72014.png",
+      "width": 183,
+      "height": 224,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "bf133223646ad6e9b7b2fcba5cb6007e91a32be930ef6f9dee51f4d81bcbf654",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72015": {
+      "path": "icons/Hero-72015.png",
+      "width": 183,
+      "height": 224,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "72ebb199c3a2b31b845969aa0b2e81dd6e4e003d8c071b5a0757af525f819f9e",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72016": {
+      "path": "icons/Hero-72016.png",
+      "width": 201,
+      "height": 224,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "1659434b51f6bdf64456f113519141ebbbf7aca767850788b7a3386c0dc86d10",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72021": {
+      "path": "icons/Hero-72021.png",
+      "width": 168,
+      "height": 187,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "93a3dffd82031e4579c602bd2de2655ae8355f7e097fee4eb638e418d1c93d27",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72022": {
+      "path": "icons/Hero-72022.png",
+      "width": 178,
+      "height": 185,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "3dddc19897fd0e7750907659f749d5bf2310dd9901bfc2fe79be26070670de5d",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72023": {
+      "path": "icons/Hero-72023.png",
+      "width": 204,
+      "height": 201,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "58581877ceb3e28cd2291a56f80fb13d6efa439e462e29dbc877b2ba09814d91",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72024": {
+      "path": "icons/Hero-72024.png",
+      "width": 208,
+      "height": 211,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "3099f9b9a7ff281a63b335e4dfe38956f27ed09f09e9466f66ed03465d4f199e",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72025": {
+      "path": "icons/Hero-72025.png",
+      "width": 222,
+      "height": 241,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "ed235d4bab7206dfddd3fd1e04a525e4de5602fb9de7dd889d3315148b8cc056",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72026": {
+      "path": "icons/Hero-72026.png",
+      "width": 232,
+      "height": 260,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "a9875ee1cfb7358dbcf216d41faee75cb2e21c31b88b7d382f0a988ed0cdd968",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72031": {
+      "path": "icons/Hero-72031.png",
+      "width": 158,
+      "height": 154,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "be1da9d0acb6f1862211c2ce40dd059814f55c2ea42b91371c614791d881af60",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72032": {
+      "path": "icons/Hero-72032.png",
+      "width": 158,
+      "height": 173,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "a2b995cc71e77b5f9d5aea3adb9bb4f44fcb685ad93ee28020ccbd437a5d1a9a",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72033": {
+      "path": "icons/Hero-72033.png",
+      "width": 155,
+      "height": 190,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "4107a85039b69b2bd535b4f4ddddc33932eab8a4f3e072b9e368a64d495447f0",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72034": {
+      "path": "icons/Hero-72034.png",
+      "width": 155,
+      "height": 202,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "fce1262ff9a0d84012560b6991cf837166e331fa451c78bd0fad446a970dbf9d",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72035": {
+      "path": "icons/Hero-72035.png",
+      "width": 167,
+      "height": 222,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "051782be3040f6fb065a4a00e3815205739af7c68a225c7bde1018b2405429c7",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:72036": {
+      "path": "icons/Hero-72036.png",
+      "width": 175,
+      "height": 222,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "d47da83878699b4340cc29e2659bbe11124a6c76e1e346aa60442af155a792d5",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73001": {
+      "path": "icons/Hero-73001.png",
+      "width": 168,
+      "height": 149,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "dbcb66ee36ad20e8a5126a0fc2b71e82c8fee63762784eda5d7a39eb053d93b7",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73002": {
+      "path": "icons/Hero-73002.png",
+      "width": 187,
+      "height": 149,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "1b81e8d92bd07191b556bdc7b59f301fecba9a49334e01c69db66abb4f2f1e2c",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73003": {
+      "path": "icons/Hero-73003.png",
+      "width": 217,
+      "height": 204,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "83f40ae7c583982e9b08fd6e253ab59369f5b51ef6352f732bb89c9ea665aa84",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73004": {
+      "path": "icons/Hero-73004.png",
+      "width": 217,
+      "height": 222,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "4cec3e8489f9ad855821f15904f90f08b4f91060c572143f96324d7aec808fe6",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73005": {
+      "path": "icons/Hero-73005.png",
+      "width": 217,
+      "height": 249,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "b89defd950c74737907ed6986c02d0018602764d493c717dc52832dce202a4b2",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73006": {
+      "path": "icons/Hero-73006.png",
+      "width": 242,
+      "height": 290,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "3eee59361ce7166f253335838aa419c44a9109eda953d801794e6eecb082e341",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73011": {
+      "path": "icons/Hero-73011.png",
+      "width": 148,
+      "height": 140,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "7c5302fd62ffd9543f1edc4303fce3e31b2dcb51f0c0b82f1801a5e4de96f4e3",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73012": {
+      "path": "icons/Hero-73012.png",
+      "width": 153,
+      "height": 147,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "3204b6ecf6002d553bff65abeec668c57c213c9cf7dc39420396324fd134e305",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73013": {
+      "path": "icons/Hero-73013.png",
+      "width": 170,
+      "height": 177,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "0ab9bad8f51d485327e3fd0e90592d828d869fc3a5f68fce5e64a62ad0e9bf4b",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73014": {
+      "path": "icons/Hero-73014.png",
+      "width": 170,
+      "height": 177,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "b3fe09841166ad267a82d2c912fc80791c0a41afa8e460e53839267f28b0be27",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73015": {
+      "path": "icons/Hero-73015.png",
+      "width": 175,
+      "height": 196,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "27e1522c5280c3c31cb31db69528bb179faaf2f014df8d062d075bfafde9d25f",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73016": {
+      "path": "icons/Hero-73016.png",
+      "width": 174,
+      "height": 202,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "d052b14f66004c04d0500edee8a4f3834ab552c2aa180967a0a31b5adc01ae9c",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73021": {
+      "path": "icons/Hero-73021.png",
+      "width": 158,
+      "height": 193,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "42aacac9669ce55f7647e7cc73c0b4377553da7613a5f1fc86c8f5ae60882e3d",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73022": {
+      "path": "icons/Hero-73022.png",
+      "width": 166,
+      "height": 208,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "e83b6b9dcb4280f5072d094de66fdece87ece95824c7f3d00a811a3333467cde",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73023": {
+      "path": "icons/Hero-73023.png",
+      "width": 181,
+      "height": 221,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "6c307b49c65ccaa7f24223a77222f18e8eccaa7bead35a06e4082589fe9b0236",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73024": {
+      "path": "icons/Hero-73024.png",
+      "width": 223,
+      "height": 238,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "3bdda610616294d0973feffceea38065c8aef302b581f2c0e8b8cf77359c32c6",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73025": {
+      "path": "icons/Hero-73025.png",
+      "width": 227,
+      "height": 241,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "0bf37612dab87f4ab6aca230305ea998b8edb017e9901c36dd3ca5c909bc3c48",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73026": {
+      "path": "icons/Hero-73026.png",
+      "width": 226,
+      "height": 265,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "da2a8bed40cac80bea54cfce56784f2d12540ff28c03e44709a05e291e574b12",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73031": {
+      "path": "icons/Hero-73031.png",
+      "width": 179,
+      "height": 149,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "981a59c721213accf21a288ffd44d28ad78c3ce9a77e9f478ca148702fcb2684",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73032": {
+      "path": "icons/Hero-73032.png",
+      "width": 179,
+      "height": 159,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "7aa91059c1d2459da2f8ade9d8c82ff636248180b0924e5da2008c9e1eedb05c",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73033": {
+      "path": "icons/Hero-73033.png",
+      "width": 183,
+      "height": 168,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "7ccd80cb3ab297d9b4cee8e9e0f70366a1d432362429a4aaf405690be25b5961",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73034": {
+      "path": "icons/Hero-73034.png",
+      "width": 183,
+      "height": 191,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "d747e0714eeb7458427f0307eae48469f99eb38cf8c9dc16eaba943506eefe2b",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73035": {
+      "path": "icons/Hero-73035.png",
+      "width": 220,
+      "height": 212,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "4a83b1bbf280a6841091df3b6089033d7b46acb1a511dc44aa931dcd1c391365",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    },
+    "Hero:73036": {
+      "path": "icons/Hero-73036.png",
+      "width": 227,
+      "height": 227,
+      "transparency": true,
+      "nominalSize": [
+        300,
+        300
+      ],
+      "sha256": "a1b436882bea641398bcf45e2dfcae5291adea2af11e034e750a0b2ca8766fd8",
+      "status": "available",
+      "source": {
+        "clientDataVersion": "1.0.24.9",
+        "descriptor": "Hero_fui",
+        "spritePath": "/images/HeroEquip/",
+        "atlas": "Hero_atlas1.png",
+        "bundle": "assets_assetspackage_fairygui_hero_atlas1.bundle",
+        "bundleHash": "9c230180355726620bfa8edcb30d4d3f"
+      }
+    }
+  }
+}

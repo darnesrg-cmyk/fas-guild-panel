@@ -1,0 +1,357 @@
+{
+  "100001": {
+    "key": "tid_attrName_100001",
+    "en": "Shieldbearer ATK",
+    "pl": "Nosiciel tarczy · ATK",
+    "plClient": "Schilddrager ATK",
+    "unit": "centiPercentagePoint",
+    "scope": "troop",
+    "class": "Shieldbearer",
+    "stat": "atk",
+    "reportAttributeId": 1100001,
+    "clientFlags": {
+      "showType": 2,
+      "showInBattle": 1,
+      "mapEffectType": [
+        7,
+        8,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "100002": {
+    "key": "tid_attrName_100002",
+    "en": "Shieldbearer DEF",
+    "pl": "Nosiciel tarczy · DEF",
+    "plClient": "Schilddrager DEF",
+    "unit": "centiPercentagePoint",
+    "scope": "troop",
+    "class": "Shieldbearer",
+    "stat": "def",
+    "reportAttributeId": 1100002,
+    "clientFlags": {
+      "showType": 2,
+      "showInBattle": 1,
+      "mapEffectType": [
+        7,
+        8,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "100003": {
+    "key": "tid_attrName_100003",
+    "en": "Shieldbearer HP",
+    "pl": "Nosiciel tarczy · HP",
+    "plClient": "Schilddrager HP",
+    "unit": "centiPercentagePoint",
+    "scope": "troop",
+    "class": "Shieldbearer",
+    "stat": "hp",
+    "reportAttributeId": 1100003,
+    "clientFlags": {
+      "showType": 2,
+      "showInBattle": 1,
+      "mapEffectType": [
+        7,
+        8,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "100004": {
+    "key": "tid_attrName_100004",
+    "en": "Shieldbearer Lethality",
+    "pl": "Nosiciel tarczy · Zabójczość",
+    "plClient": "Dodelijkheid van Schilddragers",
+    "unit": "centiPercentagePoint",
+    "scope": "troop",
+    "class": "Shieldbearer",
+    "stat": "leth",
+    "reportAttributeId": 1100004,
+    "clientFlags": {
+      "showType": 2,
+      "showInBattle": 1,
+      "mapEffectType": [
+        7,
+        8,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "100005": {
+    "key": "tid_attrName_100005",
+    "en": "Bomber ATK",
+    "pl": "Bombardier · ATK",
+    "plClient": "Bomber ATK",
+    "unit": "centiPercentagePoint",
+    "scope": "troop",
+    "class": "Bomber",
+    "stat": "atk",
+    "reportAttributeId": 1100005,
+    "clientFlags": {
+      "showType": 2,
+      "showInBattle": 1,
+      "mapEffectType": [
+        7,
+        8,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "100006": {
+    "key": "tid_attrName_100006",
+    "en": "Bomber DEF",
+    "pl": "Bombardier · DEF",
+    "plClient": "Bomber DEF",
+    "unit": "centiPercentagePoint",
+    "scope": "troop",
+    "class": "Bomber",
+    "stat": "def",
+    "reportAttributeId": 1100006,
+    "clientFlags": {
+      "showType": 2,
+      "showInBattle": 1,
+      "mapEffectType": [
+        7,
+        8,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "100007": {
+    "key": "tid_attrName_100007",
+    "en": "Bomber HP",
+    "pl": "Bombardier · HP",
+    "plClient": "Bombardier HP",
+    "unit": "centiPercentagePoint",
+    "scope": "troop",
+    "class": "Bomber",
+    "stat": "hp",
+    "reportAttributeId": 1100007,
+    "clientFlags": {
+      "showType": 2,
+      "showInBattle": 1,
+      "mapEffectType": [
+        7,
+        8,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "100008": {
+    "key": "tid_attrName_100008",
+    "en": "Bomber Lethality",
+    "pl": "Bombardier · Zabójczość",
+    "plClient": "Dodelijkheid van Bombardiers",
+    "unit": "centiPercentagePoint",
+    "scope": "troop",
+    "class": "Bomber",
+    "stat": "leth",
+    "reportAttributeId": 1100008,
+    "clientFlags": {
+      "showType": 2,
+      "showInBattle": 1,
+      "mapEffectType": [
+        7,
+        8,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "100009": {
+    "key": "tid_attrName_100009",
+    "en": "Shooter ATK",
+    "pl": "Strzelec · ATK",
+    "plClient": "Schutter ATK",
+    "unit": "centiPercentagePoint",
+    "scope": "troop",
+    "class": "Shooter",
+    "stat": "atk",
+    "reportAttributeId": 1100009,
+    "clientFlags": {
+      "showType": 2,
+      "showInBattle": 1,
+      "mapEffectType": [
+        7,
+        8,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "100010": {
+    "key": "tid_attrName_100010",
+    "en": "Shooter DEF",
+    "pl": "Strzelec · DEF",
+    "plClient": "Schutter DEF",
+    "unit": "centiPercentagePoint",
+    "scope": "troop",
+    "class": "Shooter",
+    "stat": "def",
+    "reportAttributeId": 1100010,
+    "clientFlags": {
+      "showType": 2,
+      "showInBattle": 1,
+      "mapEffectType": [
+        7,
+        8,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "100011": {
+    "key": "tid_attrName_100011",
+    "en": "Shooter HP",
+    "pl": "Strzelec · HP",
+    "plClient": "Schutter HP",
+    "unit": "centiPercentagePoint",
+    "scope": "troop",
+    "class": "Shooter",
+    "stat": "hp",
+    "reportAttributeId": 1100011,
+    "clientFlags": {
+      "showType": 2,
+      "showInBattle": 1,
+      "mapEffectType": [
+        7,
+        8,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "100012": {
+    "key": "tid_attrName_100012",
+    "en": "Shooter Lethality",
+    "pl": "Strzelec · Zabójczość",
+    "plClient": "Dodelijkheid van Schutters",
+    "unit": "centiPercentagePoint",
+    "scope": "troop",
+    "class": "Shooter",
+    "stat": "leth",
+    "reportAttributeId": 1100012,
+    "clientFlags": {
+      "showType": 2,
+      "showInBattle": 1,
+      "mapEffectType": [
+        7,
+        8,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "100026": {
+    "key": "tid_attrName_100026",
+    "en": "Increased Expedition Capacity",
+    "pl": "Zwiększona pojemność ekspedycji",
+    "unit": "raw",
+    "scope": "other",
+    "class": null,
+    "stat": null,
+    "reportAttributeId": null,
+    "clientFlags": {
+      "showType": 1,
+      "showInBattle": 0,
+      "mapEffectType": [
+        7,
+        8,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "400015": {
+    "key": "tid_attrName_400015",
+    "en": "Hero & Minion DMG during Arrests",
+    "pl": "DMG Bohatera i Knechta podczas aresztowań",
+    "unit": "centiPercentagePoint",
+    "scope": "arrests",
+    "class": null,
+    "stat": null,
+    "reportAttributeId": null,
+    "clientFlags": {
+      "showType": 2,
+      "showInBattle": 0,
+      "mapEffectType": [
+        7,
+        8,
+        1
+      ]
+    }
+  },
+  "400016": {
+    "key": "tid_attrName_400016",
+    "en": "Hero & Minion DEF during Arrests",
+    "pl": "DEF Bohatera i Knechta podczas aresztowań",
+    "unit": "centiPercentagePoint",
+    "scope": "arrests",
+    "class": null,
+    "stat": null,
+    "reportAttributeId": null,
+    "clientFlags": {
+      "showType": 2,
+      "showInBattle": 0,
+      "mapEffectType": [
+        7,
+        8,
+        1
+      ]
+    }
+  },
+  "400017": {
+    "key": "tid_attrName_400017",
+    "en": "Hero & Minion HP during Arrests",
+    "pl": "HP Bohatera i Knechta podczas aresztowań",
+    "unit": "centiPercentagePoint",
+    "scope": "arrests",
+    "class": null,
+    "stat": null,
+    "reportAttributeId": null,
+    "clientFlags": {
+      "showType": 2,
+      "showInBattle": 0,
+      "mapEffectType": [
+        7,
+        8,
+        1
+      ]
+    }
+  }
+}

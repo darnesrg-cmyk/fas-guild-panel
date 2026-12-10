@@ -1,0 +1,37 @@
+name: Deploy FAS dashboard to GitHub Pages
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/configure-pages@v5
+      - name: Build and verify public files
+        env:
+          FAS_API_ORIGIN: ${{ vars.FAS_API_ORIGIN }}
+        run: |
+          test -n "$FAS_API_ORIGIN"
+          node -e 'if (new URL(process.env.FAS_API_ORIGIN).protocol !== "https:") process.exit(1)'
+          node scripts/build.mjs
+          test -s dist/pages/index.html
+          test -s dist/pages/panel-config.js
+          test -s dist/pages/ocr/tesseract-core-lstm.wasm
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: 'dist/pages'
+      - uses: actions/deploy-pages@v4
+        id: deploy
